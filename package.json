@@ -1,0 +1,25 @@
+{
+	"name": "css-agent-cli",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit",
+		"css-agent:analyze": "node --import tsx src/cli/index.ts"
+	},
+	"dependencies": {
+		"fast-glob": "3.3.3",
+		"jsdom": "26.1.0",
+		"postcss": "8.5.28",
+		"postcss-scss": "4.0.9",
+		"postcss-selector-parser": "7.1.6"
+	},
+	"devDependencies": {
+		"@types/jsdom": "30.0.0",
+		"@types/node": "^24.0.0",
+		"tsx": "4.23.15",
+		"typescript": "5.9.3",
+		"vitest": "5.0.5"
+	}
+}
