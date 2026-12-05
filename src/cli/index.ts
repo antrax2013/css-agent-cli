@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import { executeCssAgentCli } from './css-agent-cli';
 
 // Lance l’analyse d’usage des sélecteurs CSS demandée en ligne de commande.
