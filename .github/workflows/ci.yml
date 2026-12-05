@@ -35,3 +35,6 @@ jobs:
 
       - name: Check TypeScript types
         run: npm run typecheck
+
+      - name: Build npm package
+        run: npm pack
