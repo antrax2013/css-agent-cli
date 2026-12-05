@@ -1,9 +1,16 @@
 {
-	"name": "css-agent-cli",
-	"version": "0.1.1",
+	"name": "@antrax2013/css-agent-cli",
+	"version": "0.1.2",
 	"description": "Detect potentially unused CSS selectors in pre-rendered websites.",
 	"type": "module",
 	"license": "CC0-1.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/antrax2013/css-agent-cli.git"
+	},
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com"
+	},
 	"bin": {
 		"css-agent-cli": "./dist/cli.js"
 	},
