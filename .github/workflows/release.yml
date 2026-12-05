@@ -37,14 +37,22 @@ jobs:
           PACKAGE_VERSION=$(node -p "require('./package.json').version")
           test "$GITHUB_REF_NAME" = "v$PACKAGE_VERSION"
 
+      - name: Build application
+        run: npm run build
+
       - name: Build npm package
-        run: npm pack
+        id: packaging
+        run: |
+          PACKAGE_FILE=$(npm pack --ignore-scripts)
+          test -f "$PACKAGE_FILE"
+          echo "filename=$PACKAGE_FILE" >> "$GITHUB_OUTPUT"
 
       - name: Create GitHub release
         env:
+          PACKAGE_FILE: ${{ steps.packaging.outputs.filename }}
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$GITHUB_REF_NAME" \
-            "css-agent-cli-${GITHUB_REF_NAME#v}.tgz" \
+            "$PACKAGE_FILE" \
             --verify-tag \
             --generate-notes
