@@ -47,6 +47,11 @@ jobs:
           test -f "$PACKAGE_FILE"
           echo "filename=$PACKAGE_FILE" >> "$GITHUB_OUTPUT"
 
+      - name: Run smoke test
+        env:
+          PACKAGE_FILE: ${{ steps.packaging.outputs.filename }}
+          run: bash .github/scripts/smoke-test.sh "$PACKAGE_FILE"
+
       - name: Create GitHub release
         env:
           PACKAGE_FILE: ${{ steps.packaging.outputs.filename }}
