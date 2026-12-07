@@ -27,4 +27,3 @@ echo '<html><body><div class="used">Hello</div></body></html>' > build/index.htm
 # Then
 jq -e '.reviewableUnreferencedSelectors | length == 1' analyse-css.json
 jq -e '.reviewableUnreferencedSelectors[0].selector == ".unused"' analyse-css.json
-
