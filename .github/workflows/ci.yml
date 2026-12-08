@@ -33,7 +33,7 @@ jobs:
         run: npm ci
 
       - name: Run unit tests
-        run: npm test
+        run: npm test -- --coverage --coverage.reporter=lcov '--coverage.include=src/**/*.ts'
 
       - name: Check TypeScript types
         run: npm run typecheck
