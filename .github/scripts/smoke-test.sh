@@ -24,6 +24,7 @@ echo '<html><body><div class="used">Hello</div></body></html>' > build/index.htm
 # When
 ./node_modules/.bin/css-agent-cli --project-directory . > analyse-css.json
 
-# Then
+# Then-Add
 jq -e '.reviewableUnreferencedSelectors | length == 1' analyse-css.json
 jq -e '.reviewableUnreferencedSelectors[0].selector == ".unused"' analyse-css.json
+
