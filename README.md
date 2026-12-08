@@ -2,7 +2,7 @@
 
 CLI autonome qui compare les sélecteurs des fichiers SCSS au DOM des pages HTML pré-rendues. Elle produit un rapport JSON des sélecteurs pour lesquels aucun usage n’a été observé et qui restent à examiner. Elle ne modifie aucun fichier du projet analysé.
 
-[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=antrax2013_css-agent-cli&metric=alert_status)](https://sonarcloud.io/dashboard?id=antrax2013_css-agent-cli)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=antrax2013_css-agent-cli&metric=alert_status)](https://sonarcloud.io/dashboard?id=antrax2013_css-agent-cli) [![Couverture](https://sonarcloud.io/api/project_badges/measure?project=antrax2013_css-agent-cli&metric=coverage)](https://sonarcloud.io/dashboard?id=antrax2013_css-agent-cli)
 
 ## Installation
 
