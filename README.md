@@ -2,6 +2,8 @@
 
 CLI autonome qui compare les sélecteurs des fichiers SCSS au DOM des pages HTML pré-rendues. Elle produit un rapport JSON des sélecteurs pour lesquels aucun usage n’a été observé et qui restent à examiner. Elle ne modifie aucun fichier du projet analysé.
 
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=antrax2013_css-agent-cli&metric=alert_status)](https://sonarcloud.io/dashboard?id=antrax2013_css-agent-cli)
+
 ## Installation
 
 Prérequis : Node.js 24 et npm. Exécuter les commandes depuis la racine du dépôt de la CLI, à côté de son `package.json` :
@@ -36,19 +38,19 @@ Sur succès, la CLI écrit un objet JSON sur la sortie standard (`stdout`). Exem
 
 ```json
 {
-  "reviewableUnreferencedSelectors": [
-    {
-      "selector": ".unused",
-      "source": {
-        "file": "styles.scss",
-        "line": 4
-      },
-      "usage": "unreferenced",
-      "protection": "reviewable",
-      "protectionReasons": [],
-      "evidence": []
-    }
-  ]
+	"reviewableUnreferencedSelectors": [
+		{
+			"selector": ".unused",
+			"source": {
+				"file": "styles.scss",
+				"line": 4
+			},
+			"usage": "unreferenced",
+			"protection": "reviewable",
+			"protectionReasons": [],
+			"evidence": []
+		}
+	]
 }
 ```
 
@@ -68,3 +70,9 @@ npm run typecheck
 ```
 
 Les tests couvrent notamment les deux modes d’appel, les options obligatoires et la sortie JSON du processus CLI. Les fixtures sont dans `tests/workspace/`.
+
+---
+
+# Auteur
+
+[![build](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cyril-cophignon-b58b5a5b/)
